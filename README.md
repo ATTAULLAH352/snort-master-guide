@@ -6,11 +6,7 @@
 
 > A comprehensive guide and reference for Snort Network Intrusion Detection/Prevention System (NIDS/NIPS) - from installation to enterprise deployment.
 
----
 
-## 📥 Download This Guide
-
-**[📄 Download Complete PDF Guide](#)** | **[📋 Download Cheat Sheet](#)** | **[💾 Clone Repository](#)**
 
 ---
 
@@ -602,11 +598,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## ⭐ Show Your Support
 
@@ -623,9 +614,9 @@ If you find this guide helpful, please consider:
 
 For questions, suggestions, or collaboration:
 
-- Open an issue in this repository
-- Connect on [LinkedIn](#)
-- Follow on [Twitter](#)
+
+- Connect on [https://www.linkedin.com/in/attainfosec](#)
+
 
 ---
 
@@ -637,8 +628,8 @@ For questions, suggestions, or collaboration:
 
 **Made with ❤️ for the Cybersecurity Community**
 
-[![GitHub Stars](https://img.shields.io/github/stars/yourusername/snort-master-guide?style=social)](https://github.com/yourusername/snort-master-guide)
-[![Follow](https://img.shields.io/twitter/follow/yourusername?style=social)](https://twitter.com/yourusername)
+[![GitHub Stars](https://img.shields.io/github/stars/ATTAULLAH352/snort-master-guide?style=social)](https://github.com/ATTAULLAH352/snort-master-guide)
+
 
 </div>
 
